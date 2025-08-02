@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Checkout – Quicklly</title>
+
+  <!-- CSS -->
+  <link rel="stylesheet" href="css/style.css" />
+  <link rel="stylesheet" href="css/animations.css" />
+  <link rel="stylesheet" href="css/responsive.css" />
+  <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;700&display=swap" rel="stylesheet">
+</head>
+
+<body>
+  <!-- Re-use header -->
+  <header class="site-header">
+    <h1 class="neon-title">Quicklly</h1>
+    <nav>
+      <a href="index.html">Home</a>
+      <a href="products.html">Products</a>
+      <a href="cart.html">Cart</a>
+    </nav>
+  </header>
+
+  <main class="checkout-container">
+    <h2>Checkout</h2>
+
+    <!-- Order Summary -->
+    <section class="order-summary">
+      <h3>Order Summary</h3>
+      <ul id="summary-list">
+        <!-- Cart items will be injected by JS -->
+      </ul>
+      <p><strong>Total: $<span id="order-total">0.00</span></strong></p>
+    </section>
+
+    <!-- Shipping Form -->
+    <form id="checkout-form" class="checkout-form">
+      <h3>Shipping Details</h3>
+      <label>
+        Full Name:
+        <input type="text" name="fullname" required>
+      </label>
+
+      <label>
+        Address:
+        <input type="text" name="address" required>
+      </label>
+
+      <label>
+        City:
+        <input type="text" name="city" required>
+      </label>
+
+      <label>
+        Zip Code:
+        <input type="text" name="zip" required>
+      </label>
+
+      <button type="submit" class="neon-button">Place Order</button>
+    </form>
+  </main>
+
+  <footer class="site-footer">
+    <p>&copy; 2024 Quicklly. All rights reserved.</p>
+  </footer>
+
+  <!-- JS -->
+  <script src="js/main.js"></script>
+  <script src="js/cart.js"></script>
+</body>
+</html>

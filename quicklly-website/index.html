@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Quicklly - Home</title>
+
+  <!-- CSS -->
+  <link rel="stylesheet" href="css/style.css" />
+  <link rel="stylesheet" href="css/animations.css" />
+  <link rel="stylesheet" href="css/responsive.css" />
+
+  <!-- Google Font -->
+  <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;700&display=swap" rel="stylesheet">
+</head>
+
+<body>
+  <!-- Header (reusable component) -->
+  <header class="site-header">
+    <h1 class="neon-title">Quicklly</h1>
+    <nav>
+      <a href="index.html">Home</a>
+      <a href="products.html">Products</a>
+      <a href="cart.html">Cart</a>
+    </nav>
+  </header>
+
+  <!-- Hero Section -->
+  <section class="hero">
+    <h2 class="tagline">The Future of Shopping is Here</h2>
+    <button class="neon-button" onclick="location.href='products.html'">Explore Now</button>
+  </section>
+
+  <!-- Featured Products -->
+  <section class="featured">
+    <h3>Featured Products</h3>
+    <div class="product-grid">
+      <div class="product-card">
+        <img src="assets/images/product-smartwatch.png" alt="Smartwatch" />
+        <h4>TechWear X1</h4>
+        <p>$299</p>
+        <button class="add-cart-btn" data-product="smartwatch">Add to Cart</button>
+      </div>
+
+      <div class="product-card">
+        <img src="assets/images/product-headphones.png" alt="Headphones" />
+        <h4>SoundWave Pro</h4>
+        <p>$199</p>
+        <button class="add-cart-btn" data-product="headphones">Add to Cart</button>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="site-footer">
+    <p>&copy; 2024 Quicklly. All rights reserved.</p>
+  </footer>
+
+  <!-- JS -->
+  <script src="js/main.js"></script>
+</body>
+</html>

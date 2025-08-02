@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Cart – Quicklly</title>
+
+  <!-- CSS -->
+  <link rel="stylesheet" href="css/style.css" />
+  <link rel="stylesheet" href="css/animations.css" />
+  <link rel="stylesheet" href="css/responsive.css" />
+  <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;700&display=swap" rel="stylesheet">
+</head>
+
+<body>
+  <!-- Re-use header -->
+  <header class="site-header">
+    <h1 class="neon-title">Quicklly</h1>
+    <nav>
+      <a href="index.html">Home</a>
+      <a href="products.html">Products</a>
+      <a href="cart.html">Cart</a>
+    </nav>
+  </header>
+
+  <main class="cart-container">
+    <h2>Your Shopping Cart</h2>
+
+    <!-- Cart items -->
+    <section id="cart-items">
+      <!-- JS will inject rows here -->
+    </section>
+
+    <!-- Empty state -->
+    <p id="empty-message" class="empty-cart">Your cart is empty.</p>
+
+    <!-- Cart summary -->
+    <section id="cart-summary" class="cart-summary" style="display:none;">
+      <p>Total: $<span id="cart-total">0.00</span></p>
+      <button class="neon-button" onclick="location.href='checkout.html'">Proceed to Checkout</button>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <p>&copy; 2024 Quicklly. All rights reserved.</p>
+  </footer>
+
+  <!-- JS -->
+  <script src="js/main.js"></script>
+  <script src="js/cart.js"></script>
+</body>
+</html>

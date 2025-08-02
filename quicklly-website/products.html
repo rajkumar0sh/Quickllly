@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Products – Quicklly</title>
+
+  <!-- CSS -->
+  <link rel="stylesheet" href="css/style.css" />
+  <link rel="stylesheet" href="css/animations.css" />
+  <link rel="stylesheet" href="css/responsive.css" />
+  <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;700&display=swap" rel="stylesheet">
+</head>
+
+<body>
+  <!-- Re-use header -->
+  <header class="site-header">
+    <h1 class="neon-title">Quicklly</h1>
+    <nav>
+      <a href="index.html">Home</a>
+      <a href="products.html">Products</a>
+      <a href="cart.html">Cart</a>
+    </nav>
+  </header>
+
+  <!-- Page title -->
+  <section class="page-title">
+    <h2>All Products</h2>
+  </section>
+
+  <!-- Filters (basic) -->
+  <section class="filters">
+    <label>
+      Max Price:
+      <input type="range" id="priceRange" min="0" max="500" value="500">
+      <span id="priceValue">$500</span>
+    </label>
+  </section>
+
+  <!-- Product list -->
+  <section class="products-list">
+    <div class="product-card" data-price="299">
+      <img src="assets/images/product-smartwatch.png" alt="Smartwatch">
+      <h3>TechWear X1</h3>
+      <p class="price">$299</p>
+      <button class="add-cart-btn" data-id="smartwatch" data-name="TechWear X1" data-price="299">Add to Cart</button>
+    </div>
+
+    <div class="product-card" data-price="199">
+      <img src="assets/images/product-headphones.png" alt="Headphones">
+      <h3>SoundWave Pro</h3>
+      <p class="price">$199</p>
+      <button class="add-cart-btn" data-id="headphones" data-name="SoundWave Pro" data-price="199">Add to Cart</button>
+    </div>
+
+    <div class="product-card" data-price="99">
+      <img src="assets/images/logo.png" alt="PowerBank">
+      <h3>NeoPower Bank</h3>
+      <p class="price">$99</p>
+      <button class="add-cart-btn" data-id="powerbank" data-name="NeoPower Bank" data-price="99">Add to Cart</button>
+    </div>
+  </section>
+
+  <footer class="site-footer">
+    <p>&copy; 2024 Quicklly. All rights reserved.</p>
+  </footer>
+
+  <!-- JS -->
+  <script src="js/main.js"></script>
+  <script src="js/cart.js"></script>
+</body>
+</html>

@@ -1,0 +1,29 @@
+<!-- Universal Header Component -->
+<header class="site-header">
+  <h1 class="neon-title">Quicklly</h1>
+
+  <!-- Navigation -->
+  <nav>
+    <a href="../index.html">Home</a>
+    <a href="../products.html">Products</a>
+    <a href="../cart.html">Cart</a>
+    <a href="../checkout.html">Checkout</a>
+  </nav>
+
+  <!-- Quick Cart Icon -->
+  <a href="../cart.html" class="cart-icon" aria-label="Shopping Cart">
+    <img src="../assets/icons/cart-icon.svg" alt="Cart" width="24" height="24">
+    <span id="cart-count" class="cart-badge">0</span>
+  </a>
+</header>
+
+<!-- Inline micro-script to update cart-badge via localStorage -->
+<script>
+(function () {
+  const CART_KEY = 'quicklly-cart';
+  const badge = document.getElementById('cart-count');
+  const cart = JSON.parse(localStorage.getItem(CART_KEY) || '[]');
+  const totalQty = cart.reduce((sum, item) => sum + item.qty, 0);
+  if (badge) badge.textContent = totalQty;
+})();
+</script>
